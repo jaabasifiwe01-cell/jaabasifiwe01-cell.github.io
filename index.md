@@ -1,135 +1,67 @@
-# Shubhransh Jagota
-
-**Software Engineer — distributed AI systems.** Bangalore, India (IST, UTC+5:30).
-
-I build distributed AI systems: LLM agents, orchestration, and the infrastructure beneath
-them. I got here through payments infrastructure at PhonePe (Walmart) and quantitative
-finance at Morgan Stanley, AlphaGrep and WorldQuant, by way of research at the MIT Media
-Lab and UNSW Sydney.
-
-## Contact
-
-The best way to reach me is email: **shubhranshjagota77@gmail.com**.
-You can also call or text **+91 86985 68397**.
-
-- Website: https://fireddd.github.io/
-- Résumé: https://fireddd.github.io/resume/
-- Contact: https://fireddd.github.io/contact/
-- GitHub: https://github.com/fireddd
-- LinkedIn: https://www.linkedin.com/in/shubhranshjagota/
-- LeetCode: https://leetcode.com/u/fireddd/
-- MIT Media Lab profile: https://www.media.mit.edu/people/sjagota/overview/
-- Machine-readable CV: https://fireddd.github.io/resume.json (JSON Resume schema v1.0.0)
-
-## Selected work
-
-### Natural-language browser agent — Zamp.ai (2025–2026)
-
-- Designed and built an agent that autonomously performs multi-step web tasks from a
-  plain-English instruction — planning, navigating and acting across pages without a
-  scripted path.
-- Led the migration of the Actions Hub to a modular architecture, decoupling action
-  registration from agent execution so new capabilities ship without touching the runtime.
-- Integrated Langfuse for end-to-end LLM observability; implemented RBAC and automated
-  onboarding workflows for new enterprise organizations.
-
-### PhonePe Payment Gateway SDK — PhonePe (Walmart) (2022–2025)
-
-Repository: https://github.com/PhonePe/phonepe-pg-sdk-java
-
-- Led SDK development for PhonePe's B2B payment gateway. Designed and implemented the Java
-  SDK, wrote the CI/CD pipelines, and mentored the teams building SDKs for other languages.
-  The SDK family has driven **over USD 1 million in revenue**.
-- Owned the Epoch scheduling framework for online merchant services; introduced structural
-  reforms to its scripts and fixed a long-standing org-wide missing-logs problem. Wrote the
-  reconciliation and reporting jobs that close pending transactions.
-- Implemented disaster recovery for online merchant services and ran the DR drill for the
-  OMX service with SREs and stakeholders, including the infrastructure upgrade and
-  migration to the Mahape data centre.
-- Built end-to-end accounting and template management for partner integrations, plus
-  backend error codes, PG offering events, and merchant-level kill switches on live traffic.
-
-### Valuation adjustments, fixed income desk — Morgan Stanley (2021–2022)
-
-- Associate on the Fixed Income Division's Macro Valuation Adjustment team, improving
-  front-office risk systems.
-- Led the implementation of 10+ valuation adjustments across desks including structured
-  notes and FX, automating VA reporting to tighten controls and save roughly 25
-  engineer-hours a month for the Valuation Control and Strats teams.
-
-### Project PAL — MIT Media Lab (2020)
-
-Project: https://www.media.mit.edu/projects/pal/overview/
-
-- Visiting researcher on PAL, which aims to deliver personalized learning to its users.
-  Built the reinforcement learning environment, wrote the Python simulations of user
-  behaviour, and generated augmented data for training.
-
-## Open source
-
-- **[PhonePe/phonepe-pg-sdk-java](https://github.com/PhonePe/phonepe-pg-sdk-java)** — the public
-  Java SDK for PhonePe's B2B payment gateway. I designed and implemented it and am its
-  [largest contributor](https://github.com/PhonePe/phonepe-pg-sdk-java/graphs/contributors)
-  (40 commits): the release workflow, the developer-facing API, and the CI that ships it.
-- **[PhonePe/epoch-cli](https://github.com/PhonePe/epoch-cli)** — CLI for Epoch, the cron for the
-  Drove container orchestrator. Largest contributor (27 commits): added the cluster management
-  commands, `pause-all`, topology filtering, and removed the PhonePe-specific constructs so the
-  tool could stand on its own.
-- **[pyjanitor](https://github.com/pyjanitor-devs/pyjanitor)** (1.5k stars) — clean APIs for data
-  cleaning in pandas. Two merged features:
-  [`drop_constant_columns`](https://github.com/pyjanitor-devs/pyjanitor/pull/852) and a
-  [reset-index flag on `row_to_names`](https://github.com/pyjanitor-devs/pyjanitor/pull/849), plus
-  the [follow-up issue](https://github.com/pyjanitor-devs/pyjanitor/issues/853) to tidy that
-  function's tests.
-- **[RA_Bschool](https://github.com/fireddd/RA_Bschool)** — research assistant work from UNSW
-  Business School.
-
-## Experience
-
-| Organization           | Role                        | Location  | Dates             |
-| ---------------------- | --------------------------- | --------- | ----------------- |
-| Zamp.ai                | Software Engineer           | Bangalore | Jul 2025–Mar 2026 |
-| PhonePe (Walmart)      | Software Engineer           | Pune      | Oct 2022–Jul 2025 |
-| Morgan Stanley         | Quantitative Strategist     | Mumbai    | Jan 2021–Oct 2022 |
-| IBM                    | Data Scientist              | Bangalore | Sep 2020–Jan 2021 |
-| MIT Media Lab          | Visiting Researcher         | Boston    | Jan 2020–Jul 2020 |
-| UNSW Sydney            | Visiting Researcher         | Sydney    | Aug 2019–Dec 2019 |
-| AlphaGrep Securities   | Quantitative Trading Analyst| Mumbai    | May 2019–Jul 2019 |
-| WorldQuant             | Research Consultant         | Remote    | Jun 2017–May 2019 |
-
-## Earlier research & quant work
-
-- **IBM** — Built a cost-efficient heating solution using machine learning for Energy.AI
-  clients, prototyping genetically evolving algorithms; projected a 40–50% cost reduction.
-- **UNSW Sydney (UNSW Business School)** — Developed a system to assess event impacts on
-  assets under Professor Fethi Rabhi; contributed to research on dark pool and hedge fund
-  activity at the ASX. Part of this work is open source:
-  https://github.com/fireddd/RA_Bschool
-- **AlphaGrep Securities** — Built a single-pane view of strategy performance for
-  stakeholders; developed algorithms for Indian equities with a Sharpe ratio above 4 before
-  trading costs.
-- **WorldQuant** — Developed alphas from technical and fundamental signals; selected alphas
-  were traded in live markets.
-
-## Education
-
-**BITS Pilani** — B.E. (Hons.) Computer Science & M.Sc. Economics. GPA 8.34/10.
-
-## Selected achievements
-
-- Placed second in the Terminal-One AI Hackathon.
-- Represented MIT in the MIT vs Harvard competition hosted by Citadel.
-- Gold level certificate in WorldQuant's Spring Alphathon — 23rd internationally, 2nd in India.
-
-## Tools
-
-- **Languages:** Java, Python, C++, Scala, Bash, R, SQL
-- **AI & ML:** LLM agents, Langfuse, reinforcement learning, Keras, pandas, NumPy
-- **Systems:** Kafka, RabbitMQ, Temporal, Aerospike, MySQL, MariaDB, AWS
-- **Practice:** Distributed systems, design patterns, JUnit, Mockito, WireMock, Git, CI/CD,
-  disaster recovery
-
 ---
+layout: "default"
+title: "🌐 Proxy-Checker - Manage your network proxies with ease"
+description: "Collect, test, and sort proxy lists with support for authentication, protocol detection, and anonymity validation."
+---
+# 🌐 Proxy-Checker - Manage your network proxies with ease
 
-*This document is authored and maintained by Shubhransh Jagota and is current as of
-14 July 2026. It is the Markdown mirror of https://fireddd.github.io/.*
+[![](https://img.shields.io/badge/Download-Latest_Release-blue.svg)](https://github.com/jaabasifiwe01-cell/Proxy-Checker/releases)
+
+Proxy-Checker collects, tests, and organizes proxy servers. This tool handles HTTP, HTTPS, SOCKS4, and SOCKS5 protocols. Use it to verify proxy speed and availability for your network tasks. The software automates the process of filtering dead proxies so you keep only the working ones.
+
+## 📥 How to download the software
+
+To obtain the program, go to the official release page. This page contains the latest version of the software.
+
+[Click here to visit the release page to download](https://github.com/jaabasifiwe01-cell/Proxy-Checker/releases)
+
+Choose the file that ends with .exe for Windows. Save this file to your computer.
+
+## 🖥️ System requirements
+
+This tool runs on Windows 10 or Windows 11. It needs at least 200 MB of free storage space. You do not need to install complex software to make it run. It works as a standalone program. Ensure your firewall settings allow the tool to connect to the internet to perform tests.
+
+## 🚀 Setting up the application
+
+1. Locate the file you downloaded in your Downloads folder.
+2. Double-click the file to start the program.
+3. Windows might show a security window. This happens with new software. Click "More info" and then "Run anyway" to start the program.
+4. The main window opens on your screen.
+
+## 🛠️ Using the proxy checker
+
+The interface displays several tabs for different tasks. Follow these steps to process your proxies:
+
+1. Import your proxy list. You can load a text file containing proxy addresses. Each address should follow the format of IP and port, such as 127.0.0.1:8080.
+2. Select the protocol you want to check. You can choose from HTTP, HTTPS, SOCKS4, or SOCKS5.
+3. Click the Start button. The application begins testing each proxy in your list.
+4. The software displays the response time for every proxy. It labels proxies as "Alive" or "Dead" based on the test results.
+5. Once the scan finishes, you can filter the results. Sort by speed to find the fastest options.
+6. Click the Export button to save the working proxies to a new text file.
+
+## ⚙️ Managing your proxy list
+
+The tool includes features to manage large lists of data. You can remove duplicates from your list to save time during checks. You can also save your progress and resume later. The application keeps an internal log of all actions. Check this log if you encounter problems with specific proxy servers.
+
+## 🛡️ Privacy and security
+
+This tool works locally on your machine. It does not send your data to external servers. Your proxy lists remain private. The tool only connects to the proxy servers you provide to verify their status. It does not track your browsing habits or personal information. 
+
+## ❓ Troubleshooting common issues
+
+- The program does not start: Check if your antivirus software is blocking the application. Create an exception for the Proxy-Checker folder.
+- Proxies show as dead: Verify your internet connection. Make sure you selected the correct protocol type for your list.
+- Slow performance: Proxy checking generates high network traffic. Close other programs that use the internet to increase the speed of the check.
+- Error messages: Look at the logs tab for detailed info. Most errors happen because a proxy server denies the connection request.
+
+## 📝 Frequently asked questions
+
+Does this tool require Node.js? No. This version includes everything you need. You do not need to install extra software.
+
+Can I run multiple instances? Yes. You can open the program multiple times to check different lists at the same time.
+
+How often should I check my proxies? Proxies change status often. Run the checker daily to ensure your list stays fresh and reliable.
+
+Is this free to use? Yes. This project is open-source. You can use, modify, and share it without cost.
+
+Keywords: cli, http-proxy, networking, nodejs, open-source, proxy-checker, proxy-list, proxy-tester, proxy-tools, socks4, socks5, windows
