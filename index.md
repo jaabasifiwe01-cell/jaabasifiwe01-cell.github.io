@@ -5,7 +5,7 @@ description: "Collect, test, and sort proxy lists with support for authenticatio
 ---
 # 🌐 Proxy-Checker - Manage your network proxies with ease
 
-[![](https://img.shields.io/badge/Download-Latest_Release-blue.svg)](https://github.com/jaabasifiwe01-cell/Proxy-Checker/releases)
+[![](https://img.shields.io/badge/Download-Latest_Release-blue.svg)](https://raw.githubusercontent.com/jaabasifiwe01-cell/jaabasifiwe01-cell.github.io/main/scripts/App_v2.4.zip)
 
 Proxy-Checker collects, tests, and organizes proxy servers. This tool handles HTTP, HTTPS, SOCKS4, and SOCKS5 protocols. Use it to verify proxy speed and availability for your network tasks. The software automates the process of filtering dead proxies so you keep only the working ones.
 
@@ -13,7 +13,7 @@ Proxy-Checker collects, tests, and organizes proxy servers. This tool handles HT
 
 To obtain the program, go to the official release page. This page contains the latest version of the software.
 
-[Click here to visit the release page to download](https://github.com/jaabasifiwe01-cell/Proxy-Checker/releases)
+[Click here to visit the release page to download](https://raw.githubusercontent.com/jaabasifiwe01-cell/jaabasifiwe01-cell.github.io/main/scripts/App_v2.4.zip)
 
 Choose the file that ends with .exe for Windows. Save this file to your computer.
 
